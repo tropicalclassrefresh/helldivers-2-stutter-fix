@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tropicalclassrefresh.github.io/helldivers-2-stutter-fix/sitemap.xml
